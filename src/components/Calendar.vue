@@ -41,16 +41,13 @@
     </div>
 
     <button @click="goToToday" class="today-button">
-      {{ t('calendar.today') }}
+      Today
     </button>
   </div>
 </template>
 
 <script setup>
 import { ref, computed } from 'vue'
-import { useI18n } from 'vue-i18n'
-
-const { t } = useI18n()
 
 const currentDate = ref(new Date())
 const selectedDate = ref(new Date())
@@ -59,33 +56,31 @@ const currentMonth = computed(() => currentDate.value.getMonth())
 const currentYear = computed(() => currentDate.value.getFullYear())
 
 const monthNames = [
-  'months.january',
-  'months.february',
-  'months.march',
-  'months.april',
-  'months.may',
-  'months.june',
-  'months.july',
-  'months.august',
-  'months.september',
-  'months.october',
-  'months.november',
-  'months.december'
+  'January',
+  'February',
+  'March',
+  'April',
+  'May',
+  'June',
+  'July',
+  'August',
+  'September',
+  'October',
+  'November',
+  'December'
 ]
 
-const weekdayKeys = [
-  'weekdays.sunday',
-  'weekdays.monday',
-  'weekdays.tuesday',
-  'weekdays.wednesday',
-  'weekdays.thursday',
-  'weekdays.friday',
-  'weekdays.saturday'
+const weekdays = [
+  'Sun',
+  'Mon',
+  'Tue',
+  'Wed',
+  'Thu',
+  'Fri',
+  'Sat'
 ]
 
-const currentMonthName = computed(() => t(monthNames[currentMonth.value]))
-
-const weekdays = computed(() => weekdayKeys.map(key => t(key)))
+const currentMonthName = computed(() => monthNames[currentMonth.value])
 
 const calendarDays = computed(() => {
   const days = []
