@@ -1,22 +1,14 @@
-# Vue.js Calendar with i18n
+# Vue.js Calendar
 
-A beautiful, responsive calendar UI built with Vue.js 3 and vue-i18n for internationalization support.
+A beautiful, responsive calendar UI built with Vue.js 3.
 
 ## Features
 
 - 📅 **Interactive Calendar** - Navigate through months and select dates
-- 🌍 **Multi-language Support** - Supports 5 languages (English, Spanish, French, German, Japanese)
 - 🎨 **Modern Design** - Beautiful gradient UI with smooth animations
 - 📱 **Responsive** - Works on all screen sizes
 - ⚡ **Fast** - Built with Vite for optimal performance
-
-## Languages Supported
-
-- English (en)
-- Spanish (es)
-- French (fr)
-- German (de)
-- Japanese (ja)
+- 🗓️ **English Interface** - Clean, simple interface in English
 
 ## Installation
 
@@ -59,17 +51,9 @@ languages/
 ├── vite.config.js          # Vite configuration
 ├── src/
 │   ├── main.js            # Application entry point
-│   ├── App.vue            # Root component with language selector
-│   ├── components/
-│   │   └── Calendar.vue   # Calendar component
-│   └── i18n/
-│       ├── index.js       # i18n configuration
-│       └── locales/       # Translation files
-│           ├── en.json    # English translations
-│           ├── es.json    # Spanish translations
-│           ├── fr.json    # French translations
-│           ├── de.json    # German translations
-│           └── ja.json    # Japanese translations
+│   ├── App.vue            # Root component
+│   └── components/
+│       └── Calendar.vue   # Calendar component
 └── README.md
 ```
 
@@ -84,25 +68,12 @@ languages/
   - Current day (purple gradient)
   - Selected day (darker purple)
   - Days from previous/next months (gray)
-
-### Internationalization
-
-The calendar automatically translates:
-- Month names
-- Weekday abbreviations
-- UI labels (Today, Select Language, etc.)
-
-To add a new language:
-
-1. Create a new JSON file in `src/i18n/locales/` (e.g., `it.json`)
-2. Add translations following the existing structure
-3. Import and add it to `src/i18n/index.js`
-4. Add the language option in `src/App.vue`
+- Displays full month names (January, February, etc.)
+- Shows abbreviated weekday names (Sun, Mon, Tue, etc.)
 
 ## Technologies Used
 
 - **Vue.js 3** - Progressive JavaScript framework
-- **vue-i18n** - Internationalization plugin
 - **Vite** - Next generation frontend tooling
 - **Composition API** - Modern Vue.js API
 

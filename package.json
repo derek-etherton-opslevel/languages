@@ -1,7 +1,7 @@
 {
-  "name": "vue-calendar-i18n",
+  "name": "vue-calendar",
   "version": "1.0.0",
-  "description": "A basic calendar UI with Vue.js and i18n support",
+  "description": "A basic calendar UI with Vue.js",
   "main": "index.js",
   "scripts": {
     "dev": "vite",
@@ -9,8 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "vue": "^3.3.4",
-    "vue-i18n": "^9.8.0"
+    "vue": "^3.3.4"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^4.4.0",
