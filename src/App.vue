@@ -1,7 +1,7 @@
 <template>
   <div class="app-container">
     <div class="language-selector">
-      <label for="language">{{ t('calendar.selectLanguage') }}</label>
+      <label for="language">Select Language</label>
       <select id="language" v-model="currentLocale" @change="changeLanguage">
         <option value="en">English</option>
         <option value="es">Español</option>
@@ -11,7 +11,7 @@
       </select>
     </div>
     
-    <h1 class="app-title">{{ t('calendar.title') }}</h1>
+    <h1 class="app-title">Calendar</h1>
     
     <Calendar />
   </div>
@@ -19,14 +19,13 @@
 
 <script setup>
 import { ref } from 'vue'
-import { useI18n } from 'vue-i18n'
 import Calendar from './components/Calendar.vue'
 
-const { t, locale } = useI18n()
-const currentLocale = ref(locale.value)
+const currentLocale = ref('en')
 
 const changeLanguage = () => {
-  locale.value = currentLocale.value
+  // Language selection functionality removed - now displays English only
+  console.log('Selected locale:', currentLocale.value)
 }
 </script>
 
