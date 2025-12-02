@@ -1,5 +1,7 @@
 # Vue.js Calendar with i18n
 
+> **Note:** this is definitely new
+
 A beautiful, responsive calendar UI built with Vue.js 3 and vue-i18n for internationalization support.
 
 ## Features
